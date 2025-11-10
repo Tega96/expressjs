@@ -1,0 +1,24 @@
+{
+  "name": "expressjs",
+  "version": "1.0.0",
+  "description": "express app tutorial",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "node index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Tega96/expressjs.git"
+  },
+  "author": "Tegabyte",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Tega96/expressjs/issues"
+  },
+  "homepage": "https://github.com/Tega96/expressjs#readme",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
